@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroFuturo — Agro Forte, Futuro Sustentável</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">AgroFuturo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#dados">Dados</a></li>
+        <li><a href="#pilares">Pilares</a></li>
+        <li><a href="#tecnologia">Tecnologia</a></li>
+        <li><a href="#acoes">Ações</a></li>
+      </ul>
+      <a href="#acoes" class="nav-cta">Agir Agora</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
+    <div class="hero-orb hero-orb--3"></div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow reveal">Agrinho 2026</span>
+      <h1 class="hero-title reveal">
+        Agro Forte,<br />
+        <em>Futuro</em><br />
+        Sustentável
+      </h1>
+      <p class="hero-subtitle reveal">
+        O equilíbrio entre produção e meio ambiente não é um ideal distante —
+        é a única escolha inteligente para o Brasil e o planeta.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#pilares" class="btn btn--primary">Explorar</a>
+        <a href="#dados" class="btn btn--ghost">Ver Dados</a>
+      </div>
+    </div>
+
+    <div class="hero-ticker">
+      <div class="ticker-track">
+        <span>🌱 Agricultura Regenerativa</span>
+        <span>💧 Gestão Hídrica</span>
+        <span>☀️ Energia Solar Rural</span>
+        <span>🌾 Produção Responsável</span>
+        <span>🦋 Biodiversidade</span>
+        <span>🌍 Carbono Zero</span>
+        <span>🌱 Agricultura Regenerativa</span>
+        <span>💧 Gestão Hídrica</span>
+        <span>☀️ Energia Solar Rural</span>
+        <span>🌾 Produção Responsável</span>
+        <span>🦋 Biodiversidade</span>
+        <span>🌍 Carbono Zero</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <span class="section-eyebrow">O Desafio</span>
+          <h2 class="section-title reveal">
+            O campo produz.<br />A natureza respira.<br /><em>Os dois podem coexistir.</em>
+          </h2>
+          <p class="body-text reveal">
+            O Brasil é uma das maiores potências agrícolas do mundo. Somos responsáveis
+            por alimentar bilhões de pessoas. Mas essa grandeza vem com uma responsabilidade
+            enorme: garantir que as próximas gerações também tenham terra, água e ar para viver.
+          </p>
+          <p class="body-text reveal">
+            O agro sustentável não é inimigo da produtividade — é a sua evolução. Técnicas
+            modernas, tecnologia de ponta e uma relação respeitosa com o ecossistema formam
+            a base do campo do futuro.
+          </p>
+        </div>
+        <div class="sobre-visual reveal">
+          <div class="stat-cards">
+            <div class="stat-card stat-card--accent">
+              <span class="stat-number" data-target="39">0</span><span class="stat-unit">%</span>
+              <p class="stat-label">do território brasileiro é área protegida ou vegetação nativa</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="27">0</span><span class="stat-unit">%</span>
+              <p class="stat-label">das emissões globais vêm da cadeia alimentar</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="12">0</span><span class="stat-unit">Mi</span>
+              <p class="stat-label">de propriedades rurais no Brasil</p>
+            </div>
+            <div class="stat-card stat-card--green">
+              <span class="stat-number" data-target="70">0</span><span class="stat-unit">%</span>
+              <p class="stat-label">da água doce usada mundialmente vai para a agricultura</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ DADOS VISUAIS -->
+  <section class="dados" id="dados">
+    <div class="container">
+      <span class="section-eyebrow">Panorama</span>
+      <h2 class="section-title reveal">Brasil: líder global com<br /><em>responsabilidade ambiental</em></h2>
+
+      <div class="dados-bars reveal">
+        <div class="bar-item">
+          <div class="bar-label">
+            <span>Soja</span><span class="bar-value">38%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" data-width="38" style="--bar-color: #4ade80"></div></div>
+          <p class="bar-desc">da produção mundial de soja vem do Brasil</p>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">
+            <span>Carne Bovina</span><span class="bar-value">20%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" data-width="20" style="--bar-color: #facc15"></div></div>
+          <p class="bar-desc">das exportações globais de carne bovina</p>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">
+            <span>Açúcar</span><span class="bar-value">50%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" data-width="50" style="--bar-color: #f97316"></div></div>
+          <p class="bar-desc">do açúcar exportado no mundo é brasileiro</p>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">
+            <span>Café</span><span class="bar-value">35%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" data-width="35" style="--bar-color: #c084fc"></div></div>
+          <p class="bar-desc">da produção mundial de café</p>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">
+            <span>Frango</span><span class="bar-value">34%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" data-width="34" style="--bar-color: #22d3ee"></div></div>
+          <p class="bar-desc">das exportações mundiais de frango</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ PILARES -->
+  <section class="pilares" id="pilares">
+    <div class="container">
+      <span class="section-eyebrow">Fundamentos</span>
+      <h2 class="section-title reveal">Os pilares do agro<br /><em>sustentável</em></h2>
+
+      <div class="pilares-grid">
+
+        <div class="pilar-card reveal" data-pilar="solo">
+          <div class="pilar-icon">🌱</div>
+          <h3 class="pilar-title">Solo Vivo</h3>
+          <p class="pilar-desc">
+            O plantio direto e a rotação de culturas mantêm o solo rico em matéria orgânica,
+            reduzindo erosão e aumentando a produtividade sem agroquímicos agressivos.
+          </p>
+          <div class="pilar-tags">
+            <span>Plantio Direto</span>
+            <span>Rotação</span>
+            <span>Compostagem</span>
+          </div>
+        </div>
+
+        <div class="pilar-card reveal" data-pilar="agua">
+          <div class="pilar-icon">💧</div>
+          <h3 class="pilar-title">Água Inteligente</h3>
+          <p class="pilar-desc">
+            Irrigação por gotejamento, captação de chuva e reúso de água reduzem o desperdício
+            em até 60%, mantendo a lavoura produtiva mesmo em períodos de seca.
+          </p>
+          <div class="pilar-tags">
+            <span>Gotejamento</span>
+            <span>Reúso</span>
+            <span>Monitoramento</span>
+          </div>
+        </div>
+
+        <div class="pilar-card reveal" data-pilar="floresta">
+          <div class="pilar-icon">🌳</div>
+          <h3 class="pilar-title">Floresta em Pé</h3>
+          <p class="pilar-desc">
+            O Código Florestal Brasileiro exige que produtores preservem entre 20% e 80%
+            da vegetação nativa. Reservas legais são ativos ambientais e econômicos.
+          </p>
+          <div class="pilar-tags">
+            <span>Reserva Legal</span>
+            <span>APP</span>
+            <span>Reflorestamento</span>
+          </div>
+        </div>
+
+        <div class="pilar-card reveal" data-pilar="energia">
+          <div class="pilar-icon">☀️</div>
+          <h3 class="pilar-title">Energia Limpa</h3>
+          <p class="pilar-desc">
+            Painéis solares no campo, bioenergia da cana-de-açúcar e biogás de resíduos
+            animais tornam as fazendas energeticamente autossuficientes e limpas.
+          </p>
+          <div class="pilar-tags">
+            <span>Solar</span>
+            <span>Bioenergia</span>
+            <span>Biogás</span>
+          </div>
+        </div>
+
+        <div class="pilar-card reveal" data-pilar="bio">
+          <div class="pilar-icon">🦋</div>
+          <h3 class="pilar-title">Biodiversidade</h3>
+          <p class="pilar-desc">
+            Corredores ecológicos, polinizadores nativos e controle biológico de pragas
+            fortalecem o ecossistema e reduzem a dependência de defensivos.
+          </p>
+          <div class="pilar-tags">
+            <span>Polinizadores</span>
+            <span>Bio Controle</span>
+            <span>Corredores</span>
+          </div>
+        </div>
+
+        <div class="pilar-card reveal" data-pilar="social">
+          <div class="pilar-icon">🤝</div>
+          <h3 class="pilar-title">Agro Social</h3>
+          <p class="pilar-desc">
+            Sustentabilidade é também sobre pessoas. Agricultores familiares, trabalhadores
+            rurais e comunidades indígenas são parte essencial do sistema alimentar.
+          </p>
+          <div class="pilar-tags">
+            <span>Familiar</span>
+            <span>Inclusão</span>
+            <span>Renda Justa</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ TECNOLOGIA -->
+  <section class="tecnologia" id="tecnologia">
+    <div class="container">
+      <span class="section-eyebrow">Inovação</span>
+      <h2 class="section-title reveal">O campo do<br /><em>futuro já chegou</em></h2>
+
+      <div class="tech-list">
+
+        <div class="tech-item reveal">
+          <div class="tech-num">01</div>
+          <div class="tech-content">
+            <h3>Agricultura de Precisão</h3>
+            <p>Drones, satélites e sensores de solo coletam dados em tempo real. O produtor sabe exatamente onde irrigar, adubar ou tratar, gastando menos e produzindo mais.</p>
+          </div>
+          <div class="tech-badge">IA + Dados</div>
+        </div>
+
+        <div class="tech-item reveal">
+          <div class="tech-num">02</div>
+          <div class="tech-content">
+            <h3>Bioinsumos</h3>
+            <p>Microrganismos benéficos substituem fertilizantes químicos e pesticidas sintéticos. Produtos como inoculantes de soja já economizam bilhões e reduzem emissões.</p>
+          </div>
+          <div class="tech-badge">Biotecnologia</div>
+        </div>
+
+        <div class="tech-item reveal">
+          <div class="tech-num">03</div>
+          <div class="tech-content">
+            <h3>Rastreabilidade</h3>
+            <p>Blockchain e QR codes permitem que o consumidor saiba exatamente de onde veio seu alimento, criando uma cadeia de confiança do campo à mesa.</p>
+          </div>
+          <div class="tech-badge">Blockchain</div>
+        </div>
+
+        <div class="tech-item reveal">
+          <div class="tech-num">04</div>
+          <div class="tech-content">
+            <h3>Crédito de Carbono</h3>
+            <p>Fazendas que preservam ou recuperam vegetação podem monetizar seus serviços ambientais vendendo créditos de carbono no mercado global.</p>
+          </div>
+          <div class="tech-badge">Mercado Verde</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ CITAÇÃO -->
+  <section class="quote-section">
+    <div class="container">
+      <blockquote class="big-quote reveal">
+        <span class="quote-mark">"</span>
+        Não herdamos a Terra de nossos ancestrais —
+        nós a tomamos emprestada de nossos filhos.
+        <cite>— Antoine de Saint-Exupéry</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ AÇÕES -->
+  <section class="acoes" id="acoes">
+    <div class="container">
+      <span class="section-eyebrow">O Que Fazer</span>
+      <h2 class="section-title reveal">Pequenas ações,<br /><em>grande impacto</em></h2>
+
+      <div class="acoes-grid">
+        <div class="acao-card reveal">
+          <span class="acao-icon">🛒</span>
+          <h3>Consuma Local</h3>
+          <p>Prefira produtos da agricultura familiar e da sua região. Isso reduz emissões do transporte e fortalece o pequeno produtor.</p>
+        </div>
+        <div class="acao-card reveal">
+          <span class="acao-icon">🚫</span>
+          <h3>Reduza Desperdício</h3>
+          <p>30% dos alimentos produzidos no mundo são desperdiçados. Planeje suas compras, use sobras de forma criativa e composte resíduos orgânicos.</p>
+        </div>
+        <div class="acao-card reveal">
+          <span class="acao-icon">📢</span>
+          <h3>Informe-se e Engaje</h3>
+          <p>Conheça as práticas das empresas que consome. Dê preferência às que têm compromisso ambiental verificado e cadeias transparentes.</p>
+        </div>
+        <div class="acao-card reveal">
+          <span class="acao-icon">🌳</span>
+          <h3>Plante Algo</h3>
+          <p>Uma horta em casa, uma árvore no quintal ou mudas nativas doadas para restauração. Toda ação de reflorestamento conta para o futuro.</p>
+        </div>
+        <div class="acao-card reveal">
+          <span class="acao-icon">💧</span>
+          <h3>Cuide da Água</h3>
+          <p>Use menos água, conserte vazamentos, instale captadores de chuva. A água é o recurso mais precioso da agricultura e da vida.</p>
+        </div>
+        <div class="acao-card reveal">
+          <span class="acao-icon">🗳️</span>
+          <h3>Vote Consciente</h3>
+          <p>Políticas públicas definem o rumo do agro nacional. Apoie candidatos e projetos que defendem a sustentabilidade e o Código Florestal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">🌿</span>
+          <span class="logo-text">AgroFuturo</span>
+          <p>Projeto desenvolvido para o Agrinho 2026<br />Tema: Agro Forte, Futuro Sustentável</p>
+        </div>
+        <div class="footer-links">
+          <a href="#sobre">Sobre</a>
+          <a href="#dados">Dados</a>
+          <a href="#pilares">Pilares</a>
+          <a href="#tecnologia">Tecnologia</a>
+          <a href="#acoes">Ações</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AgroFuturo — Agrinho. Feito com 🌱 pelo campo e para o planeta.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

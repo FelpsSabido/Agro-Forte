@@ -1,0 +1,134 @@
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ─── REVEAL ON SCROLL ──────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay cascata para filhos */
+.reveal:nth-child(1) { transition-delay: 0s; }
+.reveal:nth-child(2) { transition-delay: 0.08s; }
+.reveal:nth-child(3) { transition-delay: 0.16s; }
+.reveal:nth-child(4) { transition-delay: 0.24s; }
+.reveal:nth-child(5) { transition-delay: 0.32s; }
+.reveal:nth-child(6) { transition-delay: 0.40s; }
+
+/* ─── HERO ENTRADA ──────────────────────────────── */
+.hero-eyebrow.reveal { transition-delay: 0.1s; }
+.hero-title.reveal { transition-delay: 0.25s; }
+.hero-subtitle.reveal { transition-delay: 0.4s; }
+.hero-actions.reveal { transition-delay: 0.55s; }
+
+/* ─── ORB FLOAT ─────────────────────────────────── */
+.hero-orb--1 { animation: float1 8s ease-in-out infinite; }
+.hero-orb--2 { animation: float2 11s ease-in-out infinite; }
+.hero-orb--3 { animation: float3 9s ease-in-out infinite; }
+
+@keyframes float1 {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(-30px); }
+}
+@keyframes float2 {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-20px) scale(1.05); }
+}
+@keyframes float3 {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-15px) scale(0.95); }
+}
+
+/* ─── PILAR CARD HOVER SHIMMER ──────────────────── */
+.pilar-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-card);
+  background: radial-gradient(
+    ellipse at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(163, 230, 53, 0.06) 0%,
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
+}
+.pilar-card:hover::after { opacity: 1; }
+
+/* ─── PULSE ACCENT ──────────────────────────────── */
+@keyframes pulse-accent {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(163, 230, 53, 0.3); }
+  50% { box-shadow: 0 0 0 12px rgba(163, 230, 53, 0); }
+}
+
+.nav-cta {
+  animation: pulse-accent 3s ease-in-out infinite;
+}
+.nav-cta:hover {
+  animation: none;
+}
+
+/* ─── STAT NUMBER COUNTER ───────────────────────── */
+.stat-number {
+  display: inline-block;
+  transition: transform 0.3s;
+}
+.stat-card:hover .stat-number {
+  transform: scale(1.05);
+  color: #bef264;
+}
+
+/* ─── PAGE LOAD ─────────────────────────────────── */
+@keyframes fadeInPage {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+body {
+  animation: fadeInPage 0.5s ease forwards;
+}
+
+/* ─── TECH ITEM LINE ────────────────────────────── */
+.tech-item {
+  position: relative;
+}
+.tech-item::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: 0;
+  height: 1px;
+  width: 0;
+  background: var(--accent);
+  transition: width 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.tech-item:hover::after {
+  width: 100%;
+}
+
+/* ─── GLOW BUTTON ───────────────────────────────── */
+.btn--primary {
+  position: relative;
+  overflow: hidden;
+}
+.btn--primary::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 60%);
+  transform: scale(0);
+  transition: transform 0.5s;
+}
+.btn--primary:hover::before {
+  transform: scale(1);
+}
